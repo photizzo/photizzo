@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ememobong 👋</h1>
 
-<p align="center"><strong>Building for humans, in love with the cloud.</strong></p>
+<p align="center"><strong>Building for humans, in love with the cloud and huge systems.</strong></p>
 
 ---
 
